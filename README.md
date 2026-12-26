@@ -45,10 +45,3 @@ model = Sequential([
 
 ---
 
-## 📈 Visualizations
-Below are training metric plots showcasing smooth minimization of cross-entropy loss and near-perfect classification accuracy convergence:
-
-| Training & Validation Accuracy | Training & Validation Loss |
-| :---: | :---: |
-| ![Accuracy Curves](https://i.imgur.com/example_accuracy.png) | ![Loss Curves](https://i.imgur.com/example_loss.png) |
-*(Actual figures can be replaced with exports of your notebook plots)*
